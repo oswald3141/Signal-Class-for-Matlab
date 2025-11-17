@@ -44,3 +44,5 @@ caused transient effects.
 
 # Dependencies
 The code is tested in MATLAB R2025b, but should work in some older versions as well.
+
+[![View Signal-Class-for-Matlab on File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://se.mathworks.com/matlabcentral/fileexchange/182624-signal-class-for-matlab)
