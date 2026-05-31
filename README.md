@@ -14,21 +14,21 @@ operations.
 ## Dependent properties
 - `n` - number of samples.
 - `Ts` - sample period in seconds.
-- `isComplex` - a flag showing if the samples are complex-valued.
 - `t` - time vector from 0 s.
 - `re` - alias for a vector with the real part of each sample.
 - `im` - alias for a vector with the imaginary part of each sample.
-- `normalized` - signal with samples normalized to max. abs. value.
+- `Abs` - alias for a vector with the absolute value of each sample.
+- `Angle` - alias for a vector with the angle of each sample.
 
 ## Overloaded arithmetic operators
 The class provides implementations for `+`, `-`, `.*`, `.\`, `./`, `.^`, `~=`,
 `==`, and `'`. All binary operations support the singleton dimension expansion.
 
 ## Overloaded MATLAB functions
-The class implements `abs()`, `angle()`, `sum()`, `upsample()`,
-and `downsample()`. The functions behave identically to the built-in ones.
-In addition, the class has an implementation of `bsxfun()` behaving the same
-as the built-in function, but with slightly different syntax.
+The class implements `abs()`, `angle()`, `sum()`, `rms()`, `isreal()`,
+`upsample()`, and `downsample()`. The functions behave identically to the
+built-in ones. In addition, the class has an implementation of `bsxfun()`
+behaving the same as the built-in function, but with slightly different syntax.
 
 ## Custom signal processing methods
 - `apply` - apply a function to the signal.
